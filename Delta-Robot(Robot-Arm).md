@@ -16,3 +16,11 @@
 
 ## Mathematical Formula
 
+### IPK(Inverse Position Kinematics) Solution
+![](https://github.com/BROWN1213/Disaster-Area-Exploration-Rover/blob/master/HW/Delta%20Robot/Images/IPKformula_1.png?raw=true)
+![](https://github.com/BROWN1213/Disaster-Area-Exploration-Rover/blob/master/HW/Delta%20Robot/Images/IPKformula_2.png?raw=true)
+
+### FPK(Foward Position Kinematics) Solution
+![](https://github.com/BROWN1213/Disaster-Area-Exploration-Rover/blob/master/HW/Delta%20Robot/Images/FPKformula_1.png?raw=true)
+![](https://github.com/BROWN1213/Disaster-Area-Exploration-Rover/blob/master/HW/Delta%20Robot/Images/FPKformula_2.png?raw=true)
+![](https://github.com/BROWN1213/Disaster-Area-Exploration-Rover/blob/master/HW/Delta%20Robot/Images/FPKformula_3.png?raw=true)
